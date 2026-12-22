@@ -22,7 +22,7 @@ sea.
 |---|---:|---:|---:|---:|
 | **Size** | **4.84 MB** | **1.75 MB** | **1.61 MB** | **59 KB** |
 | Gzipped | 1.3 MB | 0.51 MB | 0.42 MB | 17 KB |
-| Points | 195,112 | 70,571 | 70,573 | 2,386 |
+| Points | 195,261 | 70,592 | 70,594 | 2,386 |
 | Shape | 808 land polygons | 808 land polygons | the world, with 808 land holes | one polygon, no holes |
 | Area | 1,118.73 km² | 1,118.69 km² | (everything else) | 2,755.11 km² |
 | Detail | the map's full detail | every edge within 2 m of the full file | the 2 m shape, coordinates to about 10 cm | the Home Affairs Department's district boundaries |
@@ -122,7 +122,7 @@ Department, Government of the Hong Kong SAR, published on the
 [CSDI Portal](https://portal.csdi.gov.hk/) (dataset
 `landsd_rcd_1637224243141_96556`). The map is derived from the 1:1,000
 iB1000 database and is revised every two weeks. The sheets used for the
-current build were revised between 2026-03-26 and 2026-11-19; `sheets.json`
+current build were revised between 2026-03-26 and 2026-12-03; `sheets.json`
 lists each one.
 
 Land is taken from these iB5000 feature codes:
